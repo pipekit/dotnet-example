@@ -19,3 +19,23 @@ This example uses Argo Workflows to build and test a simple .NET Core applicatio
 - We are building on arm64 for the purposes of cost efficiency. This should run fine on AMD64 as well.
 
 The Pipe URL for this repo is https://pipekit.io/pipes/da4c97b4-847e-4d1d-b0c3-e17da2c99827
+
+## Help and support
+
+### Argo Workflows support
+
+[Pipekit](https://pipekit.io/?utm_campaign=dotnet-example) employs maintainers of Argo Workflows, including a project lead maintainer (see the [Argo maintainers list](https://github.com/argoproj/argoproj/blob/main/MAINTAINERS.md)).
+Our team provides professional support for companies running Argo Workflows: we help platform teams tune pipeline performance, fix upstream bugs, and make faster technical decisions.
+Learn more at [pipekit.io/services](https://pipekit.io/services?utm_campaign=dotnet-example).
+
+For the open source project:
+
+* [Argo Workflows documentation](https://argo-workflows.readthedocs.io/)
+* [Argo Workflows on GitHub](https://github.com/argoproj/argo-workflows)
+* [Join the Argo Slack](https://argoproj.github.io/community/join-slack)
+
+### About Pipekit
+
+Pipekit is the control plane for Argo Workflows.
+Platform teams use Pipekit to manage data and CI pipelines at scale, while giving developers self-serve access to Argo.
+Try it at [pipekit.io/signup](https://pipekit.io/signup?utm_campaign=dotnet-example).
